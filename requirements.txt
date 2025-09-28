@@ -1,0 +1,11 @@
+streamlit
+PyPDF2
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+torch
+transformers
+sqlite-utils
+reportlab
+python-dotenv
